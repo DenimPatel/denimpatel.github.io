@@ -19,6 +19,7 @@ Source for my personal portfolio site, served via GitHub Pages:
 │   ├── css/
 │   │   └── style.css     # All site styling
 │   ├── js/
+│   │   ├── js-class.js   # Adds the .js class before first paint (CSP-safe)
 │   │   └── script.js     # Mobile nav, footer year, project count, scroll-reveal
 │   └── favicon.svg
 └── README.md
