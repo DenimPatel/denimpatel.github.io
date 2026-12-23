@@ -14,6 +14,13 @@ if (menuBtn && navLinks) {
       menuBtn.focus();
     }
   });
+  const mobileQuery = window.matchMedia('(max-width:640px)');
+  const onViewportChange = (e) => { if (!e.matches) setOpen(false); };
+  if (mobileQuery.addEventListener) mobileQuery.addEventListener('change', onViewportChange);
+  else if (mobileQuery.addListener) mobileQuery.addListener(onViewportChange);
+  document.addEventListener('click', (e) => {
+    if (navLinks.classList.contains('open') && !navLinks.contains(e.target) && !menuBtn.contains(e.target)) setOpen(false);
+  });
 }
 
 // footer year
