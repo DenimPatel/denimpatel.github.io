@@ -288,7 +288,8 @@ footer{padding:36px 0;}
   .proj-grid{grid-template-columns:repeat(2,1fr);}
   .app-grid{grid-template-columns:repeat(2,1fr);}
   .skills-grid{grid-template-columns:1fr;}
-  .contact-box{grid-template-columns:1fr;padding:44px 32px;}
+  .contact-box{grid-template-columns:minmax(0,1fr);padding:44px 32px;}
+  .contact-box>*{min-width:0;}
   .contact-actions{align-items:flex-start;}
 }
 @media (max-width:640px){
@@ -310,6 +311,10 @@ footer{padding:36px 0;}
   .edu-grid{grid-template-columns:1fr;}
   .tl-item{grid-template-columns:1fr;gap:8px;}
   .hero-meta{gap:22px;}
+}
+@media (max-width:359px){
+  .contact-box{padding:36px 20px;}
+  .contact-box .btn-primary{max-width:100%;overflow-wrap:anywhere;}
 }
 
 @media (prefers-reduced-motion:reduce){
