@@ -80,7 +80,7 @@ nav.links a:hover::after{width:100%;}
   font-size:14px;font-weight:600;
 }
 .nav-actions{display:flex;align-items:center;gap:14px;}
-.menu-btn{display:none;background:none;border:none;cursor:pointer;padding:6px;}
+.menu-btn{display:none;background:none;border:none;cursor:pointer;padding:6px;min-width:44px;min-height:44px;}
 .menu-btn span{display:block;width:22px;height:2px;background:var(--ink);margin:5px 0;border-radius:2px;}
 
 /* ---------- Hero ---------- */
@@ -234,7 +234,7 @@ a.proj-card:hover .proj-link svg{transform:translate(2px,-2px);}
 .app-links{display:flex;align-items:center;gap:16px;margin-top:18px;}
 .app-link{
   font-size:13px;font-weight:700;color:var(--accent-ink);
-  display:flex;align-items:center;gap:6px;font-family:'Manrope',sans-serif;
+  display:flex;align-items:center;gap:6px;font-family:'Manrope',sans-serif;min-height:44px;
 }
 .app-link svg{width:13px;height:13px;transition:transform .18s ease;}
 .app-card:hover .app-link svg{transform:translate(2px,-2px);}
