@@ -28,9 +28,9 @@ const yearEl = document.getElementById('year');
 if (yearEl) yearEl.textContent = new Date().getFullYear();
 
 // scroll reveal
-const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
 const revealEls = document.querySelectorAll('.reveal');
-if (prefersReduced) {
+if (reducedMotionQuery.matches) {
   revealEls.forEach(el => el.classList.add('is-visible'));
 } else if ('IntersectionObserver' in window) {
   const io = new IntersectionObserver((entries) => {
@@ -45,9 +45,28 @@ if (prefersReduced) {
 } else {
   revealEls.forEach(el => el.classList.add('is-visible'));
 }
+// If reduced motion turns on after load, reveal everything now: the CSS
+// forces .reveal visible only while the media query matches, so without
+// this toggling it back off would hide unrevealed sections again.
+const onReducedMotionChange = (e) => {
+  if (e.matches) revealEls.forEach(el => el.classList.add('is-visible'));
+};
+if (reducedMotionQuery.addEventListener) reducedMotionQuery.addEventListener('change', onReducedMotionChange);
+else if (reducedMotionQuery.addListener) reducedMotionQuery.addListener(onReducedMotionChange);
 
 // keep the hero project count in sync with the cards on the page
 const projectCount = document.getElementById('projectCount');
 if (projectCount) {
   projectCount.textContent = document.querySelectorAll('.proj-card, .app-card').length;
 }
+
+// keep the hero awards count in sync with the award items on the page
+// (fallback: the hardcoded value already in the HTML)
+const awardItems = document.querySelectorAll('.award-item');
+let awardCount = document.getElementById('awardCount');
+if (!awardCount) {
+  const awardStat = Array.from(document.querySelectorAll('.hero-meta .stat'))
+    .find(stat => /awards/i.test(stat.textContent));
+  awardCount = awardStat ? awardStat.querySelector('b') : null;
+}
+if (awardCount && awardItems.length) awardCount.textContent = awardItems.length;
