@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Static checks for the site: HTML validity, anchors, ids, rel, external links."""
+import base64
+import hashlib
 import re
 import ssl
 import sys
@@ -45,6 +47,25 @@ for name in PAGES:
     for tag in re.findall(r'<a [^>]*target="_blank"[^>]*>', text):
         if 'rel="noopener' not in tag:
             fail(f"{name}: target=_blank without rel=noopener: {tag[:80]}")
+    for ref in re.findall(r'(?:href|src)="([^"]+)"', text):
+        if ref.startswith(("#", "http://", "https://", "mailto:", "tel:", "data:", "//")):
+            continue
+        path = ref.split("#")[0].split("?")[0]
+        if not path:
+            continue
+        if name == "404.html" and not ref.startswith("/"):
+            fail(f"{name}: asset path not root-relative: {ref}")
+        target = ROOT / "index.html" if path == "/" else ROOT / path.lstrip("/")
+        if not target.exists():
+            fail(f"{name}: local asset missing: {ref}")
+    for block in re.findall(r"<noscript><style>(.*?)</style></noscript>", text, re.S):
+        computed = base64.b64encode(hashlib.sha256(block.encode()).digest()).decode()
+        if computed not in re.findall(r"'sha256-([^']+)'", text):
+            fail(f"{name}: CSP sha256 mismatch for <noscript><style>: computed sha256-{computed}")
+    for cid, pat in (("projectCount", r'class="(?:proj|app)-card'), ("awardCount", r'class="award-item')):
+        m = re.search(rf'id="{cid}">(\d+)<', text)
+        if m and int(m.group(1)) != len(re.findall(pat, text)):
+            fail(f"{name}: #{cid} fallback {m.group(1)} != {len(re.findall(pat, text))} elements")
 
 ctx = ssl.create_default_context()
 urls = set()
@@ -60,7 +81,7 @@ for u in sorted(urls):
     except Exception as e:
         fail(f"link {u}: {type(e).__name__}: {e}")
         continue
-    if code in (404, 410):
+    if code in (404, 410) or code >= 500:
         fail(f"link {u}: HTTP {code}")
     elif code != 200:
         warn(f"link {u}: HTTP {code} (not treated as broken)")
