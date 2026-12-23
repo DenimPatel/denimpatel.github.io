@@ -9,18 +9,25 @@ Source for my personal portfolio site, served via GitHub Pages:
 ```
 .
 ├── .editorconfig         # LF, 2-space indent, final newline
+├── .github/
+│   └── workflows/
+│       ├── ci.yml        # CI: runs scripts/check.py on push/PR
+│       └── pages.yml     # Deploys the site to GitHub Pages
 ├── .gitignore
-├── .nojekyll             # Disables Jekyll on GitHub Pages (README.md stays unpublished)
+├── .nojekyll             # Empty marker; not staged by pages.yml (see Deployment)
 ├── 404.html              # Branded not-found page
 ├── index.html            # Page markup and content
 ├── robots.txt
+├── scripts/
+│   └── check.py          # Static checks run by CI (see Verification)
 ├── sitemap.xml
 ├── assets/
+│   ├── apple-touch-icon.png
 │   ├── css/
 │   │   └── style.css     # All site styling
 │   ├── js/
 │   │   ├── js-class.js   # Adds the .js class before first paint (CSP-safe)
-│   │   └── script.js     # Mobile nav, footer year, project count, scroll-reveal
+│   │   └── script.js     # Mobile nav, footer year, project/awards counts, scroll-reveal
 │   └── favicon.svg
 └── README.md
 ```
@@ -28,7 +35,10 @@ Source for my personal portfolio site, served via GitHub Pages:
 Content lives in `index.html` as a set of `<section>` blocks (About, Experience,
 Education, Skills, Projects, Live Demos, Awards, Contact). Adding a new project, role, or
 award means editing the markup in the matching section. There is no build
-step, and the hero's project count updates itself from the cards.
+step. The hero's project and awards counts update themselves from the cards/award
+items via `script.js`, but their no-JS fallbacks — the `#projectCount` and
+`#awardCount` numbers in `index.html` — must be edited by hand whenever cards or
+awards change, or they will show stale numbers before/without JS.
 
 ## Local development
 
@@ -48,15 +58,22 @@ serve a cached copy.
 
 ## Deployment
 
-The site is published automatically by GitHub Pages from this repository's
-default branch, so pushing to it deploys the change. The empty `.nojekyll`
-file disables Jekyll, so `README.md` is not published as a page.
+GitHub Pages deploys via `.github/workflows/pages.yml` on pushes to `master`
+(and manual `workflow_dispatch` runs), not directly from the default branch.
+That workflow stages only `index.html`, `404.html`, `robots.txt`, `sitemap.xml`,
+and `assets/` into `_site/` and publishes that directory. Everything else —
+including `README.md`, `scripts/`, `.github/`, and `.nojekyll` (which is not
+even copied) — stays unpublished simply because it is not staged.
 
 ## Verification
 
-There is no CI and no automated test suite in this repo. To check a change
-locally: run the preview server above, load the changed page(s) (including
-`/404.html` for a mistyped URL), confirm they render with no console errors
-and no horizontal overflow at a narrow (mobile) width, and check that links
-and assets resolve. Re-check `git ls-files` against the structure tree above
-when adding or renaming files.
+CI (`.github/workflows/ci.yml`) runs on pushes to `master` and on pull
+requests: it installs `html5lib` and runs `scripts/check.py`, which validates
+the HTML and checks anchors, ids, `rel="noopener"` on `target="_blank"` links,
+and external links. Run `python3 scripts/check.py` locally to reproduce it
+(link checks need network access). Also check a change manually: run the
+preview server above, load the changed page(s) (including `/404.html` for a
+mistyped URL), confirm they render with no console errors and no horizontal
+overflow at a narrow (mobile) width, and check that links and assets resolve.
+Re-check `git ls-files` against the structure tree above when adding or
+renaming files.
