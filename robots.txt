@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://denimpatel.github.io/sitemap.xml

@@ -3,6 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com 'sha256-0QUhXObjDXRf76WVavT5+ydxrtYSnu40f1IqVIBTe20='; font-src https://fonts.gstatic.com">
+<meta name="theme-color" content="#FAFAF8">
 <title>Denim Patel | Senior Machine Learning Engineer</title>
 <meta name="description" content="Denim Patel, Senior Machine Learning Engineer specializing in Computer Vision, Robotics, and Autonomous Systems.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -15,12 +17,12 @@
 <meta name="twitter:title" content="Denim Patel | Senior Machine Learning Engineer">
 <meta name="twitter:description" content="Denim Patel, Senior Machine Learning Engineer specializing in Computer Vision, Robotics, and Autonomous Systems.">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Denim Patel","jobTitle":"Senior Machine Learning Engineer","url":"https://denimpatel.github.io/","sameAs":["https://linkedin.com/in/denimpatel4296/","https://github.com/DenimPatel"]}
+{"@context":"https://schema.org","@type":"Person","name":"Denim Patel","jobTitle":"Senior Machine Learning Engineer","url":"https://denimpatel.github.io/","email":"denimpatel2020@gmail.com","worksFor":{"@type":"Organization","name":"SimpliSafe"},"alumniOf":{"@type":"Organization","name":"Worcester Polytechnic Institute"},"sameAs":["https://linkedin.com/in/denimpatel4296/","https://github.com/DenimPatel","https://www.facebook.com/patel.denim"]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<script>document.documentElement.classList.add('js');</script>
+<script src="assets/js/js-class.js"></script>
 <link rel="stylesheet" href="assets/css/style.css">
 <noscript><style>
 .reveal{opacity:1 !important;transform:none !important;}
@@ -56,11 +58,11 @@
 <main id="top" tabindex="-1">
 
   <!-- HERO -->
-  <section class="hero">
+  <section class="hero" aria-labelledby="hero-heading">
     <div class="hero-grid"></div>
     <div class="wrap hero-inner">
       <div class="status-pill"><span class="status-dot"></span>Currently building at SimpliSafe · Boston, MA</div>
-      <h1>Denim Patel</h1>
+      <h1 id="hero-heading">Denim Patel</h1>
       <div class="role">Senior Machine Learning Engineer</div>
       <p class="lede">Specializing in computer vision, robotics, and autonomous systems, building intelligent systems that see, learn, and adapt.</p>
       <div class="hero-actions">
@@ -70,18 +72,18 @@
       <div class="hero-meta">
         <div class="stat"><b>6+ yrs</b><span>ML &amp; robotics experience</span></div>
         <div class="stat"><b id="projectCount">26</b><span>projects &amp; live demos</span></div>
-        <div class="stat"><b>5</b><span>awards &amp; recognitions</span></div>
+        <div class="stat"><b id="awardCount">5</b><span>awards &amp; recognitions</span></div>
         <div class="stat"><b>MS</b><span>Robotics, WPI</span></div>
       </div>
     </div>
   </section>
 
   <!-- ABOUT -->
-  <section id="about">
+  <section id="about" aria-labelledby="about-heading">
     <div class="wrap">
       <div class="section-head reveal">
         <div class="eyebrow">About</div>
-        <h2>Full ML pipeline, from research to production</h2>
+        <h2 id="about-heading">Full ML pipeline, from research to production</h2>
       </div>
       <div class="about-grid reveal">
         <div>
@@ -105,11 +107,11 @@
   </section>
 
   <!-- EXPERIENCE -->
-  <section id="experience">
+  <section id="experience" aria-labelledby="experience-heading">
     <div class="wrap">
       <div class="section-head reveal">
         <div class="eyebrow">Experience</div>
-        <h2>Where I've built things</h2>
+        <h2 id="experience-heading">Where I've built things</h2>
         <p>Six years across three teams, moving from applied research to systems running on real robots and real homes.</p>
       </div>
 
@@ -135,7 +137,7 @@
             <h3 class="tl-role">Computer Vision Software Engineer</h3>
             <div class="tl-org">iRobot</div>
             <div class="tl-loc">Pasadena, California, United States · 3 yrs 8 mos</div>
-            <ul class="tl-bullets">
+            <ul class="tl-bullets" role="list">
               <li>Led the creation of a comprehensive ground truth system for evaluating and quantifying mobile robot localization performance.</li>
               <li>Facilitated seamless information exchange among mobile robots present in the same environment.</li>
             </ul>
@@ -155,7 +157,7 @@
             <h3 class="tl-role">Machine Learning Intern</h3>
             <div class="tl-org">Samsung Research America, Think Tank Team</div>
             <div class="tl-loc">5 mos</div>
-            <ul class="tl-bullets">
+            <ul class="tl-bullets" role="list">
               <li>Implemented successful 3D object detection and classification techniques customized for kitchen settings.</li>
               <li>Work presented at CES 2021.</li>
             </ul>
@@ -173,11 +175,11 @@
   </section>
 
   <!-- EDUCATION -->
-  <section id="education">
+  <section id="education" aria-labelledby="education-heading">
     <div class="wrap">
       <div class="section-head reveal">
         <div class="eyebrow">Education</div>
-        <h2>Academic foundation</h2>
+        <h2 id="education-heading">Academic foundation</h2>
       </div>
       <div class="edu-grid reveal">
         <div class="edu-card">
@@ -195,11 +197,11 @@
   </section>
 
   <!-- SKILLS -->
-  <section id="skills">
+  <section id="skills" aria-labelledby="skills-heading">
     <div class="wrap">
       <div class="section-head reveal">
         <div class="eyebrow">Skills</div>
-        <h2>Tools of the trade</h2>
+        <h2 id="skills-heading">Tools of the trade</h2>
       </div>
       <div class="skills-grid reveal">
         <div class="skill-cat">
@@ -247,130 +249,130 @@
   </section>
 
   <!-- PROJECTS -->
-  <section id="projects">
+  <section id="projects" aria-labelledby="projects-heading">
     <div class="wrap">
       <div class="section-head reveal">
         <div class="eyebrow">Projects</div>
-        <h2>Selected work</h2>
+        <h2 id="projects-heading">Selected work</h2>
         <p>AI agents, developer tools, robotics, and computer vision projects spanning perception, planning, and hardware, most with code linked below.</p>
       </div>
 
       <div class="proj-grid reveal">
 
-        <a class="proj-card featured" href="https://github.com/DenimPatel/micro-harness" target="_blank" rel="noopener">
+        <a class="proj-card featured" href="https://github.com/DenimPatel/micro-harness" target="_blank" rel="noopener" aria-label="micro-harness on GitHub">
           <div class="featured-badge"><span class="spark">⭐</span>Featured</div>
-          <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 3v5h-5"/></svg></div>
+          <div class="proj-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 3v5h-5"/></svg></div>
           <div class="proj-tag">Agent Systems</div>
           <h3>micro-harness</h3>
           <p>An AI agent harness distilled to its essence in a single file. Read it in one sitting and understand what makes an agent an agent.</p>
-          <div class="proj-link">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></div>
+          <div class="proj-link">View on GitHub <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></div>
         </a>
 
-        <a class="proj-card featured" href="https://github.com/DenimPatel/macro-harness" target="_blank" rel="noopener">
+        <a class="proj-card featured" href="https://github.com/DenimPatel/macro-harness" target="_blank" rel="noopener" aria-label="macro-harness on GitHub">
           <div class="featured-badge"><span class="spark">⭐</span>Featured</div>
-          <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="4" rx="1"/><rect x="4" y="10" width="16" height="4" rx="1"/><rect x="4" y="16" width="16" height="4" rx="1"/></svg></div>
+          <div class="proj-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="4" rx="1"/><rect x="4" y="10" width="16" height="4" rx="1"/><rect x="4" y="16" width="16" height="4" rx="1"/></svg></div>
           <div class="proj-tag">Agent Systems</div>
           <h3>macro-harness</h3>
           <p>A production-shaped AI agent, built layer by layer: streaming, retries, memory compaction, permissions, sandboxing, and tool integrations, each one explained.</p>
-          <div class="proj-link">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></div>
+          <div class="proj-link">View on GitHub <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></div>
         </a>
 
-        <a class="proj-card featured" href="https://github.com/DenimPatel/zion" target="_blank" rel="noopener">
+        <a class="proj-card featured" href="https://github.com/DenimPatel/zion" target="_blank" rel="noopener" aria-label="Zion on GitHub">
           <div class="featured-badge"><span class="spark">⭐</span>Featured</div>
-          <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V10h4v11"/><path d="M9 21V4h6v17"/><path d="M15 21v-8h4v8"/></svg></div>
+          <div class="proj-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V10h4v11"/><path d="M9 21V4h6v17"/><path d="M15 21v-8h4v8"/></svg></div>
           <div class="proj-tag">Developer Tools</div>
           <h3>Zion</h3>
           <p>Turn any repository into an explorable 3D city. Folders are districts, files are buildings, and hotspots, ownership, and missing docs show up in the skyline. Pure Python standard library, no install step.</p>
-          <div class="proj-link">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></div>
+          <div class="proj-link">View on GitHub <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></div>
         </a>
 
-        <a class="proj-card featured" href="https://github.com/DenimPatel/laya/tree/claude/laya-quickstart-setup-nuubd0/benchmarks/command_safety" target="_blank" rel="noopener">
+        <a class="proj-card featured" href="https://github.com/DenimPatel/laya/tree/claude/laya-quickstart-setup-nuubd0/benchmarks/command_safety" target="_blank" rel="noopener" aria-label="Laya: Command-Safety Benchmark on GitHub">
           <div class="featured-badge"><span class="spark">⭐</span>Featured</div>
-          <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/></svg></div>
+          <div class="proj-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/></svg></div>
           <div class="proj-tag">AI Safety · Evaluation</div>
           <h3>Laya: Command-Safety Benchmark</h3>
           <p>A new use case for the open-source Laya decision model: gating which shell commands a coding agent may run. I built a 1,237-command labeled benchmark from GTFOBins, LOLBAS, and nl2bash, measured 0.79 AUC zero-shot, and analyzed where it fails.</p>
-          <div class="proj-link">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></div>
+          <div class="proj-link">View on GitHub <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></div>
         </a>
 
-        <a class="proj-card" href="https://github.com/DenimPatel/Visual-Odometry" target="_blank" rel="noopener">
-          <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <a class="proj-card" href="https://github.com/DenimPatel/Visual-Odometry" target="_blank" rel="noopener" aria-label="Visual Odometry on GitHub">
+          <div class="proj-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></div>
           <div class="proj-tag">Computer Vision</div>
           <h3>Visual Odometry</h3>
           <p>A mono-camera visual odometry pipeline covering feature detection, feature tracking, and pose estimation.</p>
-          <div class="proj-link">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></div>
+          <div class="proj-link">View on GitHub <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></div>
         </a>
 
-        <a class="proj-card" href="https://www.youtube.com/watch?v=Z_ClycAHN1w" target="_blank" rel="noopener">
-          <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="m9 8 6 4-6 4V8Z"/></svg></div>
+        <a class="proj-card" href="https://www.youtube.com/watch?v=Z_ClycAHN1w" target="_blank" rel="noopener" aria-label="Object Detection: Transparent Globe on YouTube">
+          <div class="proj-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="m9 8 6 4-6 4V8Z"/></svg></div>
           <div class="proj-tag">Detection</div>
           <h3>Object Detection: Transparent Globe</h3>
           <p>Detection and localization of a transparent globe, comparing classical feature-based techniques against a Faster R-CNN baseline.</p>
-          <div class="proj-link">Watch demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></div>
+          <div class="proj-link">Watch demo <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></div>
         </a>
 
-        <a class="proj-card" href="https://github.com/DenimPatel/Kalman-filter-object-tracking" target="_blank" rel="noopener">
-          <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h4l2-7 4 14 2-7h4"/></svg></div>
+        <a class="proj-card" href="https://github.com/DenimPatel/Kalman-filter-object-tracking" target="_blank" rel="noopener" aria-label="Kalman Filter Object Tracking on GitHub">
+          <div class="proj-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h4l2-7 4 14 2-7h4"/></svg></div>
           <div class="proj-tag">Tracking</div>
           <h3>Kalman Filter Object Tracking</h3>
           <p>Object tracking using a Kalman filter with a constant-velocity motion model and a shape-detection-based measurement model.</p>
-          <div class="proj-link">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></div>
+          <div class="proj-link">View on GitHub <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></div>
         </a>
 
-        <a class="proj-card" href="https://github.com/DenimPatel/ComputerVision/tree/master/Camera_calibration" target="_blank" rel="noopener">
-          <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V6a2 2 0 0 1 2-2h2M4 16v2a2 2 0 0 0 2 2h2M20 8V6a2 2 0 0 0-2-2h-2M20 16v2a2 2 0 0 1-2 2h-2"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <a class="proj-card" href="https://github.com/DenimPatel/ComputerVision/tree/master/Camera_calibration" target="_blank" rel="noopener" aria-label="Camera Calibration on GitHub">
+          <div class="proj-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V6a2 2 0 0 1 2-2h2M4 16v2a2 2 0 0 0 2 2h2M20 8V6a2 2 0 0 0-2-2h-2M20 16v2a2 2 0 0 1-2 2h-2"/><circle cx="12" cy="12" r="3"/></svg></div>
           <div class="proj-tag">Computer Vision</div>
           <h3>Camera Calibration</h3>
           <p>Gold-standard camera calibration methods, applied to place an AR object on a chessboard using the calibrated camera.</p>
-          <div class="proj-link">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></div>
+          <div class="proj-link">View on GitHub <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></div>
         </a>
 
-        <a class="proj-card" href="https://github.com/DenimPatel/Motion-Planning/tree/master/ANA*%20" target="_blank" rel="noopener">
-          <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 20l-5.5-2V4L9 6m0 14 6-2m-6 2V6m6 12 5.5 2V6L15 4m0 14V4m0 2L9 4"/></svg></div>
+        <a class="proj-card" href="https://github.com/DenimPatel/Motion-Planning/tree/master/ANA*%20" target="_blank" rel="noopener" aria-label="Motion Planning (ANA*) on GitHub">
+          <div class="proj-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 20l-5.5-2V4L9 6m0 14 6-2m-6 2V6m6 12 5.5 2V6L15 4m0 14V4m0 2L9 4"/></svg></div>
           <div class="proj-tag">Motion Planning</div>
           <h3>Motion Planning (ANA*)</h3>
           <p>Dijkstra, A*, and anytime A* variants implemented from scratch. ANA* refines path quality with each iteration.</p>
-          <div class="proj-link">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></div>
+          <div class="proj-link">View on GitHub <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></div>
         </a>
 
         <div class="proj-card">
-          <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="12" height="16" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></div>
+          <div class="proj-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="12" height="16" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></div>
           <div class="proj-tag">Robotics Hardware</div>
           <h3>SCARA Robot</h3>
           <p>Designed and developed a SCARA robot for a custom application, integrating 3D printing with frameworks like Marlin and Repetier.</p>
         </div>
 
         <div class="proj-card">
-          <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg></div>
+          <div class="proj-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg></div>
           <div class="proj-tag">Computer Vision</div>
           <h3>OpenCV: Face Recognition</h3>
           <p>Applied OpenCV's built-in algorithms, including Haar cascades, to build a facial recognition pipeline.</p>
         </div>
 
-        <a class="proj-card" href="https://github.com/DenimPatel/Motion-Planning/tree/master/Informed%20RRT*" target="_blank" rel="noopener">
-          <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="12" cy="18" r="2"/><path d="M6 8v3l6 3 6-3V8"/></svg></div>
+        <a class="proj-card" href="https://github.com/DenimPatel/Motion-Planning/tree/master/Informed%20RRT*" target="_blank" rel="noopener" aria-label="Rapidly-exploring Random Trees (RRT) on GitHub">
+          <div class="proj-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="12" cy="18" r="2"/><path d="M6 8v3l6 3 6-3V8"/></svg></div>
           <div class="proj-tag">Motion Planning</div>
           <h3>Rapidly-exploring Random Trees (RRT)</h3>
           <p>RRT and its variants (RRT* and Informed RRT*) for path planning in higher dimensions, refining path quality each iteration.</p>
-          <div class="proj-link">View on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></div>
+          <div class="proj-link">View on GitHub <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></div>
         </a>
 
         <div class="proj-card">
-          <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v6m0 0-3-2m3 2 3-2M6 21l3-7h6l3 7"/><circle cx="12" cy="12" r="2"/></svg></div>
+          <div class="proj-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v6m0 0-3-2m3 2 3-2M6 21l3-7h6l3 7"/><circle cx="12" cy="12" r="2"/></svg></div>
           <div class="proj-tag">Robotics</div>
           <h3>ROS MoveIt!</h3>
           <p>Optimized the pick-and-place operation of a robotic arm based on the physical features of target objects.</p>
         </div>
 
         <div class="proj-card">
-          <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="8" rx="2"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/></svg></div>
+          <div class="proj-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="8" rx="2"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/></svg></div>
           <div class="proj-tag">Mechatronics</div>
           <h3>Mechatronic Product Development</h3>
           <p>Developed a pan-tilt motion module optimized for low inertia and rigidity, with all motors mounted on the base.</p>
         </div>
 
         <div class="proj-card">
-          <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg></div>
+          <div class="proj-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg></div>
           <div class="proj-tag">Computer Vision</div>
           <h3>Age Prediction from Image</h3>
           <p>Predicting a person's age from a single image using a trained deep learning model.</p>
@@ -381,11 +383,11 @@
   </section>
 
   <!-- LIVE DEMOS -->
-  <section id="apps">
+  <section id="apps" aria-labelledby="apps-heading">
     <div class="wrap">
       <div class="section-head reveal">
         <div class="eyebrow">Live Demos</div>
-        <h2>Published GitHub Pages apps</h2>
+        <h2 id="apps-heading">Published GitHub Pages apps</h2>
         <p>Standalone interactive web apps I've designed, built, and shipped end-to-end, each hosted on GitHub Pages.</p>
       </div>
 
@@ -393,125 +395,125 @@
 
         <div class="app-card featured">
           <div class="featured-badge"><span class="spark">⭐</span>Featured</div>
-          <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M6 9v6M18 9a9 9 0 0 1-9 9M18 6a3 3 0 1 0-3-3 3 3 0 0 0 3 3Z"/></svg></div>
+          <div class="proj-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M6 9v6M18 9a9 9 0 0 1-9 9M18 6a3 3 0 1 0-3-3 3 3 0 0 0 3 3Z"/></svg></div>
           <div class="proj-tag">Education</div>
           <h3>GitLearn</h3>
           <p>Curriculum-based, interactive way to learn Git: guided lessons with a live visualization of your repo state, plus a free-form Playground mode.</p>
           <div class="app-links">
-            <a href="https://denimpatel.github.io/GitLearn/" target="_blank" rel="noopener" class="app-link">Live Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
-            <a href="https://github.com/DenimPatel/GitLearn" target="_blank" rel="noopener" class="app-link app-link-secondary">Source</a>
+            <a href="https://denimpatel.github.io/GitLearn/" target="_blank" rel="noopener" class="app-link" aria-label="GitLearn live demo">Live Demo <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+            <a href="https://github.com/DenimPatel/GitLearn" target="_blank" rel="noopener" class="app-link app-link-secondary" aria-label="GitLearn source">Source</a>
           </div>
         </div>
 
         <div class="app-card featured">
           <div class="featured-badge"><span class="spark">⭐</span>Featured</div>
-          <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="8" height="6" rx="1"/><rect x="13" y="4" width="8" height="6" rx="1"/><rect x="3" y="14" width="8" height="6" rx="1"/><rect x="13" y="14" width="8" height="6" rx="1"/></svg></div>
+          <div class="proj-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="8" height="6" rx="1"/><rect x="13" y="4" width="8" height="6" rx="1"/><rect x="3" y="14" width="8" height="6" rx="1"/><rect x="13" y="14" width="8" height="6" rx="1"/></svg></div>
           <div class="proj-tag">Education</div>
           <h3>Interactive Courses</h3>
           <p>255 interactive guides spanning AI, vision & geometry, and math. Build real intuition by seeing every concept animated, not just reading about it.</p>
           <div class="app-links">
-            <a href="https://denimpatel.github.io/interactive-courses/" target="_blank" rel="noopener" class="app-link">Live Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
-            <a href="https://github.com/DenimPatel/interactive-courses" target="_blank" rel="noopener" class="app-link app-link-secondary">Source</a>
+            <a href="https://denimpatel.github.io/interactive-courses/" target="_blank" rel="noopener" class="app-link" aria-label="Interactive Courses live demo">Live Demo <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+            <a href="https://github.com/DenimPatel/interactive-courses" target="_blank" rel="noopener" class="app-link app-link-secondary" aria-label="Interactive Courses source">Source</a>
           </div>
         </div>
 
         <div class="app-card featured">
           <div class="featured-badge"><span class="spark">⭐</span>Featured</div>
-          <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v8M8 7h8M8 17h8"/><rect x="3" y="14" width="18" height="7" rx="2"/></svg></div>
+          <div class="proj-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v8M8 7h8M8 17h8"/><rect x="3" y="14" width="18" height="7" rx="2"/></svg></div>
           <div class="proj-tag">Education</div>
           <h3>diff-learning</h3>
           <p>Build a GPT from an empty file, one diff at a time. Step through each lesson's code change, then run and tweak every step right in your browser.</p>
           <div class="app-links">
-            <a href="https://denimpatel.github.io/diff-learning/" target="_blank" rel="noopener" class="app-link">Live Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
-            <a href="https://github.com/DenimPatel/diff-learning" target="_blank" rel="noopener" class="app-link app-link-secondary">Source</a>
+            <a href="https://denimpatel.github.io/diff-learning/" target="_blank" rel="noopener" class="app-link" aria-label="diff-learning live demo">Live Demo <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+            <a href="https://github.com/DenimPatel/diff-learning" target="_blank" rel="noopener" class="app-link app-link-secondary" aria-label="diff-learning source">Source</a>
           </div>
         </div>
 
         <div class="app-card">
-          <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17h3l3-9 4 14 3-11 2 6h3"/></svg></div>
+          <div class="proj-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17h3l3-9 4 14 3-11 2 6h3"/></svg></div>
           <div class="proj-tag">ML Systems</div>
           <h3>Transformer Inference Roofline Explorer</h3>
           <p>Interactive, learning-first visualizer for Transformer inference roofline analysis: arithmetic intensity, batch size, latency, and cost tradeoffs.</p>
           <div class="app-links">
-            <a href="https://denimpatel.github.io/transformer-inference-roofline-explorer/" target="_blank" rel="noopener" class="app-link">Live Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
-            <a href="https://github.com/DenimPatel/transformer-inference-roofline-explorer" target="_blank" rel="noopener" class="app-link app-link-secondary">Source</a>
+            <a href="https://denimpatel.github.io/transformer-inference-roofline-explorer/" target="_blank" rel="noopener" class="app-link" aria-label="Transformer Inference Roofline Explorer live demo">Live Demo <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+            <a href="https://github.com/DenimPatel/transformer-inference-roofline-explorer" target="_blank" rel="noopener" class="app-link app-link-secondary" aria-label="Transformer Inference Roofline Explorer source">Source</a>
           </div>
         </div>
 
         <div class="app-card">
-          <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+          <div class="proj-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
           <div class="proj-tag">Education</div>
           <h3>Interactive Information Theory</h3>
           <p>Build intuition for probability, information content, entropy, KL divergence, and channel capacity using a biased coin as a running example.</p>
           <div class="app-links">
-            <a href="https://denimpatel.github.io/interactive-information-theory/" target="_blank" rel="noopener" class="app-link">Live Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
-            <a href="https://github.com/DenimPatel/interactive-information-theory" target="_blank" rel="noopener" class="app-link app-link-secondary">Source</a>
+            <a href="https://denimpatel.github.io/interactive-information-theory/" target="_blank" rel="noopener" class="app-link" aria-label="Interactive Information Theory live demo">Live Demo <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+            <a href="https://github.com/DenimPatel/interactive-information-theory" target="_blank" rel="noopener" class="app-link app-link-secondary" aria-label="Interactive Information Theory source">Source</a>
           </div>
         </div>
 
         <div class="app-card">
-          <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15c2-6 4-9 6-3s4 3 6-3"/></svg></div>
+          <div class="proj-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15c2-6 4-9 6-3s4 3 6-3"/></svg></div>
           <div class="proj-tag">Finance</div>
           <h3>Black-Scholes Sensitivity Analysis</h3>
           <p>Interactive exploration of Black-Scholes option pricing sensitivities (the Greeks) as volatility, time, and market parameters change.</p>
           <div class="app-links">
-            <a href="https://denimpatel.github.io/black-scholes-sensitivity-analysis/" target="_blank" rel="noopener" class="app-link">Live Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
-            <a href="https://github.com/DenimPatel/black-scholes-sensitivity-analysis" target="_blank" rel="noopener" class="app-link app-link-secondary">Source</a>
+            <a href="https://denimpatel.github.io/black-scholes-sensitivity-analysis/" target="_blank" rel="noopener" class="app-link" aria-label="Black-Scholes Sensitivity Analysis live demo">Live Demo <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+            <a href="https://github.com/DenimPatel/black-scholes-sensitivity-analysis" target="_blank" rel="noopener" class="app-link app-link-secondary" aria-label="Black-Scholes Sensitivity Analysis source">Source</a>
           </div>
         </div>
 
         <div class="app-card">
-          <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><path d="M7 13h4v4H7z"/></svg></div>
+          <div class="proj-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><path d="M7 13h4v4H7z"/></svg></div>
           <div class="proj-tag">Productivity</div>
           <h3>EisenMatrix Calendar</h3>
           <p>A calendar that helps you choose what to work on next, using Eisenhower Matrix prioritization and drag-and-drop tasks, integrated into a full calendar view.</p>
           <div class="app-links">
-            <a href="https://denimpatel.github.io/eisenmatrix-calendar/" target="_blank" rel="noopener" class="app-link">Live Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
-            <a href="https://github.com/DenimPatel/eisenmatrix-calendar" target="_blank" rel="noopener" class="app-link app-link-secondary">Source</a>
+            <a href="https://denimpatel.github.io/eisenmatrix-calendar/" target="_blank" rel="noopener" class="app-link" aria-label="EisenMatrix Calendar live demo">Live Demo <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+            <a href="https://github.com/DenimPatel/eisenmatrix-calendar" target="_blank" rel="noopener" class="app-link app-link-secondary" aria-label="EisenMatrix Calendar source">Source</a>
           </div>
         </div>
 
         <div class="app-card">
-          <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 0 1 5 0c0 1.5-2.5 2-2.5 4"/><circle cx="12" cy="16.5" r=".6" fill="currentColor" stroke="none"/></svg></div>
+          <div class="proj-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 0 1 5 0c0 1.5-2.5 2-2.5 4"/><circle cx="12" cy="16.5" r=".6" fill="currentColor" stroke="none"/></svg></div>
           <div class="proj-tag">Reference</div>
           <h3>AI</h3>
           <p>Informational site charting the history of AI: key milestones from the Turing Test to AlphaFold, plus notes on robotics, ROS, and computer vision.</p>
           <div class="app-links">
-            <a href="https://denimpatel.github.io/AI/" target="_blank" rel="noopener" class="app-link">Live Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
-            <a href="https://github.com/DenimPatel/AI" target="_blank" rel="noopener" class="app-link app-link-secondary">Source</a>
+            <a href="https://denimpatel.github.io/AI/" target="_blank" rel="noopener" class="app-link" aria-label="AI live demo">Live Demo <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+            <a href="https://github.com/DenimPatel/AI" target="_blank" rel="noopener" class="app-link app-link-secondary" aria-label="AI source">Source</a>
           </div>
         </div>
 
         <div class="app-card">
-          <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>
+          <div class="proj-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>
           <div class="proj-tag">Computer Vision</div>
           <h3>Image Editor</h3>
           <p>Browser-based image editor with filters, adjustments, and cropping tools. No server round-trip required.</p>
           <div class="app-links">
-            <a href="https://denimpatel.github.io/Image-editor/" target="_blank" rel="noopener" class="app-link">Live Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
-            <a href="https://github.com/DenimPatel/Image-editor" target="_blank" rel="noopener" class="app-link app-link-secondary">Source</a>
+            <a href="https://denimpatel.github.io/Image-editor/" target="_blank" rel="noopener" class="app-link" aria-label="Image Editor live demo">Live Demo <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+            <a href="https://github.com/DenimPatel/Image-editor" target="_blank" rel="noopener" class="app-link app-link-secondary" aria-label="Image Editor source">Source</a>
           </div>
         </div>
 
         <div class="app-card">
-          <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M9 13h6M9 17h6M9 9h1"/></svg></div>
+          <div class="proj-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M9 13h6M9 17h6M9 9h1"/></svg></div>
           <div class="proj-tag">Research</div>
           <h3>Research Paper Feed</h3>
           <p>A curated, feed-style browser for discovering and tracking new research papers.</p>
           <div class="app-links">
-            <a href="https://denimpatel.github.io/research-paper-feed/" target="_blank" rel="noopener" class="app-link">Live Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
-            <a href="https://github.com/DenimPatel/research-paper-feed" target="_blank" rel="noopener" class="app-link app-link-secondary">Source</a>
+            <a href="https://denimpatel.github.io/research-paper-feed/" target="_blank" rel="noopener" class="app-link" aria-label="Research Paper Feed live demo">Live Demo <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+            <a href="https://github.com/DenimPatel/research-paper-feed" target="_blank" rel="noopener" class="app-link app-link-secondary" aria-label="Research Paper Feed source">Source</a>
           </div>
         </div>
 
         <div class="app-card">
-          <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
+          <div class="proj-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
           <div class="proj-tag">Algorithms</div>
           <h3>Wordify</h3>
           <p>Turns phone numbers into memorable words using a dictionary-backed keypad search, and back again.</p>
           <div class="app-links">
-            <a href="https://denimpatel.github.io/wordify/" target="_blank" rel="noopener" class="app-link">Live Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
-            <a href="https://github.com/DenimPatel/wordify" target="_blank" rel="noopener" class="app-link app-link-secondary">Source</a>
+            <a href="https://denimpatel.github.io/wordify/" target="_blank" rel="noopener" class="app-link" aria-label="Wordify live demo">Live Demo <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+            <a href="https://github.com/DenimPatel/wordify" target="_blank" rel="noopener" class="app-link app-link-secondary" aria-label="Wordify source">Source</a>
           </div>
         </div>
 
@@ -520,31 +522,31 @@
   </section>
 
   <!-- AWARDS -->
-  <section id="awards">
+  <section id="awards" aria-labelledby="awards-heading">
     <div class="wrap">
       <div class="section-head reveal">
         <div class="eyebrow">Recognition</div>
-        <h2>Awards</h2>
+        <h2 id="awards-heading">Awards</h2>
       </div>
       <div class="awards-list reveal">
         <div class="award-item">
-          <div class="award-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M8.5 13 7 22l5-3 5 3-1.5-9"/></svg></div>
+          <div class="award-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M8.5 13 7 22l5-3 5 3-1.5-9"/></svg></div>
           <div class="award-text"><b>iRobot R&amp;D Excellence Award</b><span>iRobot</span></div>
         </div>
         <div class="award-item">
-          <div class="award-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M8.5 13 7 22l5-3 5 3-1.5-9"/></svg></div>
+          <div class="award-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M8.5 13 7 22l5-3 5 3-1.5-9"/></svg></div>
           <div class="award-text"><b>Best Robot Design Award, "Asobi" theme</b><span>ABU Robocon India</span></div>
         </div>
         <div class="award-item">
-          <div class="award-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M8.5 13 7 22l5-3 5 3-1.5-9"/></svg></div>
+          <div class="award-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M8.5 13 7 22l5-3 5 3-1.5-9"/></svg></div>
           <div class="award-text"><b>TOYOTA Award for Unique Robot Design, "Robominton"</b><span>ABU Robocon International</span></div>
         </div>
         <div class="award-item">
-          <div class="award-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M8.5 13 7 22l5-3 5 3-1.5-9"/></svg></div>
+          <div class="award-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M8.5 13 7 22l5-3 5 3-1.5-9"/></svg></div>
           <div class="award-text"><b>National Winner, ROBOCON 2015</b><span>ABU Robocon India</span></div>
         </div>
         <div class="award-item">
-          <div class="award-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M8.5 13 7 22l5-3 5 3-1.5-9"/></svg></div>
+          <div class="award-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M8.5 13 7 22l5-3 5 3-1.5-9"/></svg></div>
           <div class="award-text"><b>National Winner, ROBOCON 2014</b><span>ABU Robocon India</span></div>
         </div>
       </div>
@@ -552,24 +554,24 @@
   </section>
 
   <!-- CONTACT -->
-  <section id="contact">
+  <section id="contact" aria-labelledby="contact-heading">
     <div class="wrap">
       <div class="contact-box reveal">
         <div>
-          <h2>Let's talk about what you're building.</h2>
+          <h2 id="contact-heading">Let's talk about what you're building.</h2>
           <p>Open to conversations on computer vision, robotics, and ML systems roles, or just a good technical chat.</p>
         </div>
         <div class="contact-actions">
           <a href="mailto:denimpatel2020@gmail.com" class="btn btn-primary">denimpatel2020@gmail.com</a>
           <div class="social-row">
             <a href="https://linkedin.com/in/denimpatel4296/" target="_blank" rel="noopener" aria-label="LinkedIn">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6Z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6Z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
             </a>
             <a href="https://github.com/DenimPatel" target="_blank" rel="noopener" aria-label="GitHub">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+              <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
             </a>
             <a href="https://www.facebook.com/patel.denim" target="_blank" rel="noopener" aria-label="Facebook">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3Z"/></svg>
+              <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3Z"/></svg>
             </a>
           </div>
         </div>
