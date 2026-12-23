@@ -283,6 +283,10 @@ footer{padding:36px 0;}
 .js .reveal.is-visible{opacity:1;transform:translateY(0);}
 
 /* ---------- Responsive ---------- */
+@media (max-width:760px){
+  nav.links{gap:18px;}
+  nav.links a,.brand,.nav-cta{white-space:nowrap;}
+}
 @media (max-width:860px){
   .about-grid{grid-template-columns:1fr;gap:32px;}
   .proj-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
