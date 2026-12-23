@@ -165,7 +165,7 @@ nav.links a:hover::after{width:100%;}
 
 /* ---------- Skills ---------- */
 .skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px 40px;}
-.skill-cat h4{font-size:14px;text-transform:uppercase;letter-spacing:0.06em;color:var(--muted);margin-bottom:14px;}
+.skill-cat h3{font-size:14px;text-transform:uppercase;letter-spacing:0.06em;color:var(--muted);margin-bottom:14px;}
 .skill-cat .chip-row{margin-top:0;}
 .skill-cat .chip{background:var(--surface);}
 
